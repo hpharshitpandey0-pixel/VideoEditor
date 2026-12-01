@@ -1,0 +1,65 @@
+/* My Personal Editor — Empirically Sampled Design Tokens */
+:root {
+  /* === Mode A: Editorial Paper-Grid (16:9 Case Study & Explainer) === */
+  --paper-ground: #f4f4ec;
+  --paper-ground-cool: #dedede;
+  --paper-grid-line: rgba(0, 0, 0, 0.08);
+  --paper-ink: #060606;
+  --paper-ink-muted: #525252;
+  --paper-highlight-yellow: rgba(245, 197, 66, 0.55);
+  --paper-green: #389870;
+  --paper-green-bright: #68b030;
+  --paper-crimson: #c84848;
+  --paper-cobalt: #1e366c;
+  --paper-sky: #18a8f0;
+
+  /* === Mode A2: Cobalt Blueprint & Dark Tech (16:9 Hook / Aerospace) === */
+  --blueprint-ground: #030205;
+  --blueprint-obsidian: #141414;
+  --blueprint-cobalt: #0028a0;
+  --blueprint-steel: #7888c8;
+  --blueprint-ice: #e4ecf4;
+
+  /* === Mode B: Dark Espresso Split-Screen (9:16 Dev/AI Explainer) === */
+  --split-ground-center: #2c2420;
+  --split-ground-mid: #201914;
+  --split-ground-edge: #100c08;
+  --split-card-light: #f5f3ed;
+  --split-terminal-bg: #1e1e1e;
+  --split-accent-orange: #f89050;
+  --split-accent-brass: #b88840;
+  --split-caption-muted: rgba(245, 242, 238, 0.55);
+  --split-success: #10b981;
+  --split-error: #ef4444;
+
+  /* === Mode C: Clean SaaS White & Editorial Cream (9:16 Ads/Kinetic) === */
+  --saas-white: #ffffff;
+  --saas-blue: #2040a8;
+  --editorial-cream: #fcf4e8;
+  --editorial-ice: #ebf4f7;
+  --editorial-teal: #0b4f6c;
+  --editorial-espresso: #5a3c2a;
+  --editorial-red: #f60000;
+
+  /* === Typography === */
+  --font-display: "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  --font-serif-accent: "Playfair Display", serif;
+}
+
+.ref-paper-grid {
+  background-color: var(--paper-ground);
+  background-image:
+    linear-gradient(var(--paper-grid-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--paper-grid-line) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+.ref-espresso-radial {
+  background: radial-gradient(
+    circle at 50% 35%,
+    var(--split-ground-center) 0%,
+    var(--split-ground-mid) 52%,
+    var(--split-ground-edge) 100%
+  );
+}
